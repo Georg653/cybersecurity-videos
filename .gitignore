@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+local/
+studio/fonts/
+.env*
+.DS_Store
