@@ -12,7 +12,7 @@ python studio/render.py clip --start 18.5 --seconds 3
 python studio/render.py full
 ```
 
-Итоговые файлы в build — poses.jpg, board.jpg, clip.mp4 и full.mp4. Команда full рисует все кадры заново, используя звук из assets/incognito.mp4. В репозитории лежит облегчённый пример 540 × 960. Рендер строится в 1080 × 1920. При повторном запуске файлы в build с теми же именами заменяются. Итоги согласованного выпуска вынеси в отдельную папку.
+Итоговые файлы в build — poses.jpg, board.jpg, clip.mp4 и full.mp4. Команда full рисует все кадры заново, используя звук из assets/incognito.mp4. Файл отсутствует в репозитории. Для clip и full передай готовую дорожку через `--audio local/v1/mix.wav` или добавь исходный MP4 локально. Рендер строится в 1080 × 1920. При повторном запуске файлы в build с теми же именами заменяются. Итоги согласованного выпуска вынеси в отдельную папку.
 
 Шрифты берутся из studio/fonts, системного каталога Windows или DejaVu в Linux. Если нет нужных гарнитур, добавь файлы DejaVuSans-Bold.ttf, DejaVuSansMono.ttf, DejaVuSansMono-Bold.ttf и DejaVuSerif.ttf в studio/fonts. Другие метрики могут изменить ширину текста. На macOS и Linux сборка здесь не проверялась.
 

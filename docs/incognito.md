@@ -1,6 +1,6 @@
 # Эталон · Как сайты узнают тебя даже в инкогнито
 
-[Смотреть со звуком](../assets/incognito.mp4) · [Лист поз](../assets/poses.jpg) · [Тайминги озвучки](../templates/edit.json)
+[Раскадровка](../assets/board.jpg) · [Лист поз](../assets/poses.jpg) · [Тайминги озвучки](../templates/edit.json)
 
 ## Текст после монтажа
 
